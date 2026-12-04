@@ -1,8 +1,8 @@
 # Thursday 3 December 2026 — The World in One Day
 
-![Competition](https://make.fun/badge/news-image-20261203.svg)
-![Rank](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-99/rank.svg)
-![Reward](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-99/reward.svg)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-99/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/muhammadaldy198/news-image-20261203-99/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 A single 1024×1024 broadsheet image of one day's world news: 37 dated
 stories — 3 hero scenes, 10 illustrated scene cards and 24 briefs —
